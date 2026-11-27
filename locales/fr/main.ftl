@@ -143,6 +143,7 @@ ImperialNobilityRoster = Noblesse Impériale
 KhorneRoster = Khorne
 LizardmenRoster = Hommes–lézards
 NecromanticHorrorRoster = Horreurs Nécromantiques
+NightGoblin = Gobelins de le Nuit
 NorseRoster = Nordiques
 NurgleRoster = Nurgle
 OgreRoster = Ogres
@@ -387,6 +388,14 @@ Kroxigor = Kroxigor
 ZombieLineman = Trois-quart Zombie
 GhoulRunner = Coureur Goule
 FleshGolem = Golem de Chair
+
+# NightGoblin
+
+NightGoblinLineman = Trois-quart Gobelin de la Nuit
+SquigHerder = Maître-squig
+SquigHopper = Squigalier
+SquigWrangler = Dompte-squig
+CaveSquig = Squig des Cavernes
 
 # Norse
 
@@ -742,6 +751,8 @@ ReallyStupid = Gros Débile
 Regeneration = Régénération
 RightStuff = Poids Plume
 SecretWeapon = Arme Secrète
+SquigRage = Rage de Squig
+SquigRestraint = Squig sous contrôle
 Stab = Poignard
 Stunty = Minus
 Swoop = Piqué

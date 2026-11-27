@@ -27,6 +27,7 @@ pub(crate) fn roster_list() -> Vec<Roster> {
         Roster::Khorne,
         Roster::Lizardmen,
         Roster::NecromanticHorror,
+        Roster::NightGoblin,
         Roster::Norse,
         Roster::Nurgle,
         Roster::Ogre,
@@ -480,6 +481,30 @@ pub(crate) fn roster_definition_from(roster: &Roster) -> Option<RosterDefinition
             maximum_big_men_quantity: 0,
             special_leagues: vec![SpecialLeague::SylvanianSpotlight],
             special_rules: vec![SpecialRule::MastersOfUndeath],
+            dedicated_fans_information: DedicatedFansInformation::for_version(&VERSION),
+        }),
+
+        Roster::NightGoblin => Some(RosterDefinition {
+            version: VERSION,
+            tier: 3,
+            staff_information: vec![
+                StaffInformation::CHEERLEADER,
+                StaffInformation::ASSISTANT,
+                StaffInformation::APOTHECARY,
+                StaffInformation::REROLL_70,
+            ],
+            positions: vec![
+                Position::NightGoblinLineman,
+                Position::SquigHerder,
+                Position::SquigHopper,
+                Position::SquigWrangler,
+                Position::CaveSquig,
+                Position::TrainedTroll,
+            ],
+            default_journeyman_position: Position::NightGoblinLineman,
+            maximum_big_men_quantity: 1,
+            special_leagues: vec![SpecialLeague::UnderworldChallenge],
+            special_rules: vec![SpecialRule::BriberyAndCorruption],
             dedicated_fans_information: DedicatedFansInformation::for_version(&VERSION),
         }),
 

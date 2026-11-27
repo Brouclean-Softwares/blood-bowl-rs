@@ -2004,6 +2004,162 @@ pub fn positon_definition_from(roster: &Roster, position: &Position) -> Option<P
         }),
 
         //*************************************************************************************
+        // NightGoblin
+        //*************************************************************************************
+        (Roster::NightGoblin, Position::NightGoblinLineman) => Some(PositionDefinition {
+            keywords: vec![Keyword::Lineman, Keyword::Goblin],
+            maximum_quantity: 16,
+            cost: 45000,
+            characteristics: HashMap::from([
+                (Characteristic::MovementAllowance, 6),
+                (Characteristic::Strength, 2),
+                (Characteristic::Agility, 3),
+                (Characteristic::PassingAbility, 4),
+                (Characteristic::ArmourValue, 8),
+            ]),
+            skills: vec![
+                Skill::Dodge,
+                Skill::RightStuff,
+                Skill::Shadowing,
+                Skill::Stunty,
+                Skill::Taunt,
+            ],
+            primary_skill_categories: vec![SkillCategory::Agility, SkillCategory::Devious],
+            secondary_skill_categories: vec![
+                SkillCategory::General,
+                SkillCategory::Pass,
+                SkillCategory::Strength,
+            ],
+            is_big_man: false,
+        }),
+        (Roster::NightGoblin, Position::SquigHerder) => Some(PositionDefinition {
+            keywords: vec![Keyword::Special, Keyword::Goblin],
+            maximum_quantity: 2,
+            cost: 55000,
+            characteristics: HashMap::from([
+                (Characteristic::MovementAllowance, 6),
+                (Characteristic::Strength, 2),
+                (Characteristic::Agility, 3),
+                (Characteristic::PassingAbility, 5),
+                (Characteristic::ArmourValue, 8),
+            ]),
+            skills: vec![
+                Skill::Dodge,
+                Skill::DisturbingPresence,
+                Skill::Fend,
+                Skill::SquigRestraint,
+                Skill::Stunty,
+            ],
+            primary_skill_categories: vec![SkillCategory::Agility, SkillCategory::Devious],
+            secondary_skill_categories: vec![
+                SkillCategory::General,
+                SkillCategory::Pass,
+                SkillCategory::Strength,
+            ],
+            is_big_man: false,
+        }),
+        (Roster::NightGoblin, Position::SquigHopper) => Some(PositionDefinition {
+            keywords: vec![Keyword::Goblin, Keyword::Special, Keyword::Squig],
+            maximum_quantity: 2,
+            cost: 80000,
+            characteristics: HashMap::from([
+                (Characteristic::MovementAllowance, 7),
+                (Characteristic::Strength, 3),
+                (Characteristic::Agility, 3),
+                (Characteristic::PassingAbility, 4),
+                (Characteristic::ArmourValue, 8),
+            ]),
+            skills: vec![
+                Skill::Dodge,
+                Skill::JumpUp,
+                Skill::MonstrousMouth,
+                Skill::PogoStick,
+                Skill::SquigRage,
+            ],
+            primary_skill_categories: vec![SkillCategory::Agility, SkillCategory::Devious],
+            secondary_skill_categories: vec![
+                SkillCategory::General,
+                SkillCategory::Pass,
+                SkillCategory::Strength,
+            ],
+            is_big_man: false,
+        }),
+        (Roster::NightGoblin, Position::SquigWrangler) => Some(PositionDefinition {
+            keywords: vec![Keyword::Goblin, Keyword::Special, Keyword::Squig],
+            maximum_quantity: 2,
+            cost: 70000,
+            characteristics: HashMap::from([
+                (Characteristic::MovementAllowance, 3),
+                (Characteristic::Strength, 7),
+                (Characteristic::Agility, 3),
+                (Characteristic::ArmourValue, 8),
+            ]),
+            skills: vec![
+                Skill::BallChain,
+                Skill::NoBall,
+                Skill::SquigRage,
+                Skill::Stunty,
+            ],
+            primary_skill_categories: vec![SkillCategory::Devious, SkillCategory::Strength],
+            secondary_skill_categories: vec![SkillCategory::Agility, SkillCategory::General],
+            is_big_man: false,
+        }),
+        (Roster::NightGoblin, Position::CaveSquig) => Some(PositionDefinition {
+            keywords: vec![Keyword::Special, Keyword::Squig],
+            maximum_quantity: 2,
+            cost: 85000,
+            characteristics: HashMap::from([
+                (Characteristic::MovementAllowance, 6),
+                (Characteristic::Strength, 4),
+                (Characteristic::Agility, 3),
+                (Characteristic::ArmourValue, 9),
+            ]),
+            skills: vec![
+                Skill::Frenzy,
+                Skill::JumpUp,
+                Skill::MonstrousMouth,
+                Skill::NoBall,
+                Skill::PogoStick,
+                Skill::SquigRage,
+            ],
+            primary_skill_categories: vec![],
+            secondary_skill_categories: vec![
+                SkillCategory::Agility,
+                SkillCategory::Devious,
+                SkillCategory::General,
+                SkillCategory::Strength,
+            ],
+            is_big_man: false,
+        }),
+        (Roster::NightGoblin, Position::TrainedTroll) => Some(PositionDefinition {
+            keywords: vec![Keyword::BigGuy, Keyword::Troll],
+            maximum_quantity: 1,
+            cost: 115000,
+            characteristics: HashMap::from([
+                (Characteristic::MovementAllowance, 4),
+                (Characteristic::Strength, 5),
+                (Characteristic::Agility, 5),
+                (Characteristic::PassingAbility, 5),
+                (Characteristic::ArmourValue, 10),
+            ]),
+            skills: vec![
+                Skill::AlwaysHungry,
+                Skill::MightyBlow,
+                Skill::ProjectileVomit,
+                Skill::ReallyStupid,
+                Skill::Regeneration,
+                Skill::ThrowTeamMate,
+            ],
+            primary_skill_categories: vec![SkillCategory::Strength],
+            secondary_skill_categories: vec![
+                SkillCategory::Agility,
+                SkillCategory::General,
+                SkillCategory::Pass,
+            ],
+            is_big_man: true,
+        }),
+
+        //*************************************************************************************
         // Norse
         //*************************************************************************************
         (Roster::Norse, Position::NorseRaiderLineman) => Some(PositionDefinition {

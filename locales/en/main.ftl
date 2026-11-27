@@ -143,6 +143,7 @@ ImperialNobilityRoster = Imperial Nobility
 KhorneRoster = Khorne
 LizardmenRoster = Lizardmen
 NecromanticHorrorRoster = Necromantic Horror
+NightGoblin = Night Goblin
 NorseRoster = Norse
 NurgleRoster = Nurgle
 OgreRoster = Ogre
@@ -387,6 +388,14 @@ Kroxigor = Kroxigor
 ZombieLineman = Zombie Lineman
 GhoulRunner = Ghoul Runner
 FleshGolem = Flesh Golem
+
+# NightGoblin
+
+NightGoblinLineman = Night Goblin Lineman
+SquigHerder = Squig Herder
+SquigHopper = Squig Hopper
+SquigWrangler = Squig Wrangler
+CaveSquig = Cave Squig
 
 # Norse
 
@@ -742,6 +751,8 @@ ReallyStupid = Really Stupid
 Regeneration = Regeneration
 RightStuff = Right Stuff
 SecretWeapon = Secret Weapon
+SquigRage = Squig Rage
+SquigRestraint = Squig Restraint
 Stab = Stab
 Stunty = Stunty
 Swoop = Swoop

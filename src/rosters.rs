@@ -29,6 +29,7 @@ pub enum Roster {
     Khorne,
     Lizardmen,
     NecromanticHorror,
+    NightGoblin,
     Norse,
     Nurgle,
     Ogre,

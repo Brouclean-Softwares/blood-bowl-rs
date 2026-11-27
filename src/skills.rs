@@ -160,6 +160,8 @@ pub enum Skill {
     Regeneration,
     RightStuff,
     SecretWeapon,
+    SquigRage,
+    SquigRestraint,
     Stab,
     Stunty,
     Swoop,

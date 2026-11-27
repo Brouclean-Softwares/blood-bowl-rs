@@ -456,6 +456,8 @@ pub(crate) fn roster_definition_from(roster: &Roster) -> Option<RosterDefinition
             dedicated_fans_information: DedicatedFansInformation::for_version(&VERSION),
         }),
 
+        Roster::NightGoblin => None,
+
         Roster::Norse => Some(RosterDefinition {
             version: VERSION,
             tier: 1,

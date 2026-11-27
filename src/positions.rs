@@ -140,6 +140,13 @@ pub enum Position {
     Werewolf,
     FleshGolem,
 
+    // NightGoblin
+    NightGoblinLineman,
+    SquigHerder,
+    SquigHopper,
+    SquigWrangler,
+    CaveSquig,
+
     // Norse
     NorseRaiderLineman,
     BeerBoar,
@@ -374,6 +381,7 @@ pub enum Keyword {
     Snotling,
     Spawn,
     Spite,
+    Squig,
     Squirrel,
     Thrall,
     Treeman,
