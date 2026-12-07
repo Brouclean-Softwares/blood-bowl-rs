@@ -131,6 +131,21 @@ impl Team {
         current_staff_quantity < staff_maximum && treasury >= staff_price as i32
     }
 
+    pub fn can_remove_staff(&self, staff: &Staff) -> bool {
+        self.staff_quantity(staff) > 0
+    }
+
+    pub fn remove_staff(&mut self, staff: &Staff) -> Result<u8, Error> {
+        if !self.can_remove_staff(staff) {
+            return Err(Error::StaffAlreadyAtMinimum);
+        }
+
+        let new_staff_quantity = self.staff_quantity(staff) - 1;
+        self.staff.insert(*staff, new_staff_quantity);
+
+        Ok(new_staff_quantity)
+    }
+
     pub fn position_number_under_contract(&self, position: &Position) -> u8 {
         let mut position_number_under_contract = 0;
 

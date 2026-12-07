@@ -14,6 +14,7 @@ PositionNotDefined = Position not defined
 PositionMaxExceeded = Position maximum exceeded
 TooMuchBigMen = Too much big men
 StaffNotInRoster = Staff does not exist for this roster
+StaffAlreadyAtMinimum = Staff is already at the minimum
 StaffExceededMaximum = Staff exceeded maximum
 IncorrectTreasury = Incorrect treasury
 PlayersMustMatchTeamVersion = Players must match the team version

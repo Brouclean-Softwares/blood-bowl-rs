@@ -17,6 +17,7 @@ pub enum Error {
     PositionMaxExceeded,
     TooMuchBigMen,
     StaffNotInRoster,
+    StaffAlreadyAtMinimum,
     StaffExceededMaximum,
     IncorrectTreasury,
     PlayersMustMatchTeamVersion,
