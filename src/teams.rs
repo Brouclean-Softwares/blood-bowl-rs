@@ -143,6 +143,15 @@ impl Team {
         let new_staff_quantity = self.staff_quantity(staff) - 1;
         self.staff.insert(*staff, new_staff_quantity);
 
+        if self.is_drafting() {
+            let staff_price = self
+                .staff_information(staff)
+                .ok_or(Error::StaffNotInRoster)?
+                .price_for_team(&self);
+
+            self.treasury = self.treasury + staff_price as i32;
+        }
+
         Ok(new_staff_quantity)
     }
 
