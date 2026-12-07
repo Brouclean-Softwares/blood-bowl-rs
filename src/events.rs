@@ -431,7 +431,23 @@ impl Game {
                 return Err(Error::UnsupportedVersion);
             }
 
+            (_, GameEvent::HalfTime) => {
+                if self.first_half_finished() {
+                    return Err(Error::FirstHalfAlreadyFinished);
+                }
+            }
+
+            (_, GameEvent::ExtraTime) => {
+                if self.second_half_finished() {
+                    return Err(Error::SecondHalfAlreadyFinished);
+                }
+            }
+
             (_, GameEvent::GameEnd) => {
+                if self.game_finished() {
+                    return Err(Error::GameAlreadyFinished);
+                }
+
                 if self.needs_winner && !self.is_having_winner() {
                     return Err(Error::GameNeedsAWinner);
                 }
