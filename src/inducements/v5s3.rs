@@ -115,7 +115,7 @@ pub(crate) fn inducement_maximum_for_roster(inducement: &Inducement, roster: &Ro
 
 pub fn inducement_price_for_roster(inducement: &Inducement, roster: &Roster) -> u32 {
     match (inducement, roster, roster.definition(VERSION)) {
-        (Inducement::PrayersToNuffle, _, _) => 10000,
+        (Inducement::PrayersToNuffle, _, _) => 25000,
         (Inducement::PartTimeAssistantCoaches, _, _) => 20000,
         (Inducement::TempAgencyCheerleaders, _, _) => 5000,
         (Inducement::TeamMascot, _, _) => 25000,

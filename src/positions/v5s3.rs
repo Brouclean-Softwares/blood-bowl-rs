@@ -228,7 +228,7 @@ pub fn positon_definition_from(roster: &Roster, position: &Position) -> Option<P
         (Roster::Bretonnian, Position::KnightCatcher) => Some(PositionDefinition {
             keywords: vec![Keyword::Catcher, Keyword::Human],
             maximum_quantity: 2,
-            cost: 85000,
+            cost: 90000,
             characteristics: HashMap::from([
                 (Characteristic::MovementAllowance, 7),
                 (Characteristic::Strength, 3),
@@ -236,7 +236,12 @@ pub fn positon_definition_from(roster: &Roster, position: &Position) -> Option<P
                 (Characteristic::PassingAbility, 4),
                 (Characteristic::ArmourValue, 9),
             ]),
-            skills: vec![Skill::Dauntless, Skill::NervesOfSteel, Skill::Catch],
+            skills: vec![
+                Skill::Dauntless,
+                Skill::NervesOfSteel,
+                Skill::Catch,
+                Skill::HitAndRun,
+            ],
             primary_skill_categories: vec![SkillCategory::Agility, SkillCategory::General],
             secondary_skill_categories: vec![SkillCategory::Strength],
             is_big_man: false,
@@ -260,10 +265,10 @@ pub fn positon_definition_from(roster: &Roster, position: &Position) -> Option<P
         (Roster::Bretonnian, Position::GrailKnight) => Some(PositionDefinition {
             keywords: vec![Keyword::Blitzer, Keyword::Human],
             maximum_quantity: 2,
-            cost: 95000,
+            cost: 100000,
             characteristics: HashMap::from([
                 (Characteristic::MovementAllowance, 7),
-                (Characteristic::Strength, 3),
+                (Characteristic::Strength, 4),
                 (Characteristic::Agility, 3),
                 (Characteristic::PassingAbility, 4),
                 (Characteristic::ArmourValue, 10),
@@ -941,7 +946,7 @@ pub fn positon_definition_from(roster: &Roster, position: &Position) -> Option<P
         (Roster::Dwarf, Position::Deathroller) => Some(PositionDefinition {
             keywords: vec![Keyword::BigGuy, Keyword::Dwarf, Keyword::Special],
             maximum_quantity: 1,
-            cost: 170000,
+            cost: 120000,
             characteristics: HashMap::from([
                 (Characteristic::MovementAllowance, 5),
                 (Characteristic::Strength, 7),
@@ -2782,8 +2787,12 @@ pub fn positon_definition_from(roster: &Roster, position: &Position) -> Option<P
                 Skill::ThickSkull,
                 Skill::Unsteady,
             ],
-            primary_skill_categories: vec![SkillCategory::General, SkillCategory::Strength],
-            secondary_skill_categories: vec![SkillCategory::Agility, SkillCategory::Devious],
+            primary_skill_categories: vec![SkillCategory::Strength],
+            secondary_skill_categories: vec![
+                SkillCategory::General,
+                SkillCategory::Agility,
+                SkillCategory::Devious,
+            ],
             is_big_man: false,
         }),
         (Roster::Orc, Position::UntrainedTroll) => Some(PositionDefinition {
